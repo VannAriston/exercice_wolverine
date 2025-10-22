@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #d4e8cd;
+    
+}
+
+.personnage {
+    position: relative;
+    width: 300px;
+    height: 500px;
+}
+
+
+.tete {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background-color: #ffd700;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.tete .carre-visage {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #e6955c;
+    left: 50%;
+    top: 75%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+.triangle-gauche,
+.triangle-droit {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+
+.triangle-gauche {
+    border-width: 0 30px 50px 0;
+    border-color: transparent #000 transparent transparent;
+    left: 9px;
+    transform: rotate(180deg);
+}
+
+.triangle-droit {
+    border-width: 50px 30px 0 0;
+    border-color: #000 transparent transparent transparent;
+    right: 9px;
+    transform: rotate(180deg);
+}
+
+
+
+
+.corps {
+    position: absolute;
+    width: 120px;
+    height: 150px;
+    background-color: #ffd700;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+
+.ceinture {
+    position: absolute;
+    width: 100%;
+    height: 33px;
+    background-color: #ff0000;
+    bottom: 40px;
+}
+
+
+.slip {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 40px 60px 0 60px;
+    border-color: #4c9cf8 transparent transparent transparent;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.epaulette {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    top: 0;
+    z-index: 2;
+}
+
+.epaulette.gauche {
+    left: 0;
+    border-width: 45px 0 0 30px;
+    border-color: #4c9cf8 transparent transparent transparent;
+    transform: translateX(-100%);
+}
+
+.epaulette.droite {
+    right: 0;
+    border-width: 45px 30px 0 0;
+    border-color: #4c9cf8 transparent transparent transparent;
+    transform: translateX(100%);
+}
+
+
+.bras {
+    position: absolute;
+    width: 40px;
+    height: 124px;
+    background-color: #e6955c;
+    top: 0;
+    z-index: 0;
+}
+
+.bras.gauche {
+    left: 0;
+    transform: translateX(-100%);
+}
+
+.bras.droit {
+    right: 0;
+    transform: translateX(100%);
+}
+
+
+.gant {
+    position: absolute;
+    width: 100%;
+    height: 40px;
+    background-color: #4c9cf8;
+    bottom: 0;
+    border-radius: 5px;
+}
+
+
+.griffes {
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.griffe {
+    width: 4px;
+    height: 45px;
+    background-color: silver;
+    margin: 0 2px;
+    box-shadow: 0 0 2px rgba(0,0,0,0.3);
+}
+
+
+.jambe {
+    position: absolute;
+    width: 35px;
+    height: 120px;
+    background-color: #ffd700;
+    top: 240px;
+}
+
+.jambe.gauche {
+    left: 90px;
+}
+
+.jambe.droite {
+    right: 90px;
+}
